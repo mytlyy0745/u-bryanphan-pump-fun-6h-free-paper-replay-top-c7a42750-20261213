@@ -49,7 +49,7 @@ const FADE_NET_SOL = -0.5; // recent net flow that says the wave is over
 const PROBE_SOL = 0.011;
 const PROBE_TARGET_COINS = 23; // distinct round-tripped coins to aim for (guardrail: 20)
 const PROBE_TP = 0.04;
-const PROBE_SL = -0.05;
+const PROBE_SL = -0.035;
 const PROBE_MAX_HOLD = 600; // ~4 minutes
 const PROBE_FLOW_WINDOW = 375;
 
