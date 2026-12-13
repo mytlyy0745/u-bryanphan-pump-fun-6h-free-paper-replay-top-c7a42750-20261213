@@ -37,7 +37,7 @@ const MAIN_MIN_REBOUND = 1.12; // price vs the flow window's low: the turn must 
 const MAIN_MAX_TRADES = 20; // hard cap on main-sleeve entries over the window
 
 // ---- exits ----
-const TP = 0.2;
+const TP = 0.22;
 const SL = -0.08;
 const TRAIL_ARM = 0.08;
 const TRAIL_GIVEBACK = 0.04; // exit if value falls this far below its post-entry peak
